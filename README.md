@@ -1,5 +1,7 @@
 # 🎬 Movies Recommendation System
-![alt text](<img/Screenshot 2025-08-12 at 15-32-26 Vite React.png>)
+![alt text](img/UI.png)
+
+![alt text](<img/movie Search.png>)
 
 📌 Overview
 The Movies Recommendation System is an AI-powered platform designed to recommend movies based on semantic similarity between their descriptions, titles, and genres.
@@ -73,10 +75,10 @@ Backend is built with Node.js + Express.js.
      Recommendation by Target Movie ID
      Recommendation by Search Term
 
-![img ](<img/Screenshot 2025-08-12 170932.png>)
+img/HLD.png
 
 ## Data-Flow Diagram
-![alt text](img/diagram-export-8-12-2025-5_29_15-PM.png)
+img/Data-Flow.png
 
 ## 🔘Installation
 Instructions on how to set up the project locally.
