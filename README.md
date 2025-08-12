@@ -94,7 +94,7 @@ Instructions on how to set up the project locally.
  3. Create environment variables
 
        cp .env.example .env  
-       - Edit .env with your MongoDB URI, Hugging Face API key, and other settings
+       Edit .env with your MongoDB URI, Hugging Face API key, and other settings
 
 4. Install frontend dependencies
 
@@ -103,13 +103,13 @@ Instructions on how to set up the project locally.
 
  5. Set up MongoDB
 
-        - Start local MongoDB server OR
-        - Use MongoDB Atlas and paste connection string in backend .env
+       Start local MongoDB server OR
+       Use MongoDB Atlas and paste connection string in backend .env
 
  6. Run the backend server
 
-        cd ../backend   
-        npm run dev
+       cd ../backend   
+       npm run dev
 
  7. Run the frontend application
 
