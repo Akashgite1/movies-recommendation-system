@@ -16,7 +16,6 @@ This project is intended for:
 🧠 What Are Vector Embeddings in AI?
 Vector embeddings are numerical representations of data (e.g., text, images) in a high-dimensional space.
 For example, the sentence "A superhero movie with time travel" is converted into a 384-dimensional vector like:
-![alt text](<img/movie Search.png>)
 
 ``Semantically similar items will have embeddings that are close in this vector space.``
        
@@ -27,6 +26,7 @@ For example, the sentence "A superhero movie with time travel" is converted into
 Vector similarity search finds items in a database whose embeddings are most similar to a given query vector.
 Common metrics include cosine similarity and dot product.
 In this project, similarity search is performed using MongoDB's Vector Search index.
+![alt text](<img/movie Search.png>)
 
 🤖 Hugging Face Model
 We use Hugging Face's all-MiniLM-L6-v2 model from the Sentence Transformers library.
@@ -74,10 +74,10 @@ Backend is built with Node.js + Express.js.
      Recommendation by Target Movie ID
      Recommendation by Search Term
 
-img/HLD.png
+![alt text](img/HLD.png)
 
 ## Data-Flow Diagram
-img/Data-Flow.png
+![img/Data-Flow.png](img/Data-Flow.png)
 
 ## 🔘Installation
 Instructions on how to set up the project locally.
