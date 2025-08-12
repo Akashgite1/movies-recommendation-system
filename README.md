@@ -86,35 +86,35 @@ Instructions on how to set up the project locally.
        git clone https://github.com/your-username/movies-recommendation-system.git
        cd movies-recommendation-system
 
- 2. Install backend dependencies
+2. Install backend dependencies
 
-         cd backend   
-         npm install
+        cd backend   
+        npm install
 
- 3. Create environment variables
+3. Create environment variables
 
-         cp .env.example .env  
-         Edit .env with your MongoDB URI, Hugging Face API key, and other settings
+        cp .env.example .env  
+        Edit .env with your MongoDB URI, Hugging Face API key, and other settings
 
 4. Install frontend dependencies
 
-         cd ../frontend   
-         npm install
+        cd ../frontend   
+        npm install
 
- 5. Set up MongoDB
+5. Set up MongoDB
 
-         Start local MongoDB server OR
-         Use MongoDB Atlas and paste connection string in backend .env
+        Start local MongoDB server OR
+        Use MongoDB Atlas and paste connection string in backend .env
 
- 6. Run the backend server
+6. Run the backend server
 
-         cd ../backend   
-         npm run dev
+        cd ../backend   
+        npm run dev
 
- 7. Run the frontend application
+7. Run the frontend application
 
-         cd ../frontend  
-         npm run dev
+        cd ../frontend  
+        npm run dev
 
 
 
