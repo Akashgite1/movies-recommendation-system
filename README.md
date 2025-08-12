@@ -55,17 +55,15 @@ Backend is built with Node.js + Express.js.
 📂 Project Structure
 
     ├── backend/                
-    │   ├── routes/           
-    │   ├── services/          
+    │   ├── index.js/           
+    │   ├── createEmbeddings.js/          
     │   ├── db.js            
-    │   └── embeddings/         
+    │   └── getHuggingFaceEmbeddings.js/        
     ├── frontend/                
     │   ├── components/        
     │   ├── pages/            
     │   └── services/          
-    └── ml/                   
-        ├── embeddings.py       
-        └── similarity.py       
+        
 
 
 ## High-Level Design (HLD)
