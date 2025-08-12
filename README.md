@@ -1,8 +1,6 @@
 # 🎬 Movies Recommendation System
 ![alt text](img/UI.png)
 
-![alt text](<img/movie Search.png>)
-
 📌 Overview
 The Movies Recommendation System is an AI-powered platform designed to recommend movies based on semantic similarity between their descriptions, titles, and genres.
 It leverages vector embeddings generated from Hugging Face and OpenAI models to enable fast, accurate similarity searches in MongoDB.
@@ -18,6 +16,7 @@ This project is intended for:
 🧠 What Are Vector Embeddings in AI?
 Vector embeddings are numerical representations of data (e.g., text, images) in a high-dimensional space.
 For example, the sentence "A superhero movie with time travel" is converted into a 384-dimensional vector like:
+![alt text](<img/movie Search.png>)
 
 ``Semantically similar items will have embeddings that are close in this vector space.``
        
